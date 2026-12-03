@@ -1,0 +1,667 @@
+[
+  {
+    "image": "test_01.webp",
+    "verdict": "OK",
+    "failed": [],
+    "checks": [
+      {
+        "component": "Base plate",
+        "status": "PRESENT",
+        "distance": 0.0076,
+        "threshold": 0.1401
+      },
+      {
+        "component": "Top-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.046,
+        "threshold": 0.2079
+      },
+      {
+        "component": "Top-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0061,
+        "threshold": 0.2299
+      },
+      {
+        "component": "Bottom-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0403,
+        "threshold": 0.1448
+      },
+      {
+        "component": "Bottom-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0076,
+        "threshold": 0.188
+      },
+      {
+        "component": "Large brass output gear",
+        "status": "PRESENT",
+        "distance": 0.0315,
+        "threshold": 0.1572
+      },
+      {
+        "component": "Output gear washer and nut",
+        "status": "PRESENT",
+        "distance": 0.0134,
+        "threshold": 0.1944
+      },
+      {
+        "component": "Middle (idler) gear",
+        "status": "PRESENT",
+        "distance": 0.0164,
+        "threshold": 0.1472
+      },
+      {
+        "component": "Circlip on idler gear",
+        "status": "PRESENT",
+        "distance": 0.0098,
+        "threshold": 0.1441
+      },
+      {
+        "component": "Compound gear (upper gear)",
+        "status": "PRESENT",
+        "distance": 0.0106,
+        "threshold": 0.1518
+      },
+      {
+        "component": "Circlip on compound gear",
+        "status": "PRESENT",
+        "distance": 0.0038,
+        "threshold": 0.1646
+      },
+      {
+        "component": "Bearing blocks (pair)",
+        "status": "PRESENT",
+        "distance": 0.0206,
+        "threshold": 0.1636
+      },
+      {
+        "component": "Bearing-block screws",
+        "status": "PRESENT",
+        "distance": 0.0047,
+        "threshold": 0.1489
+      },
+      {
+        "component": "Motor and mounting plate",
+        "status": "PRESENT",
+        "distance": 0.0106,
+        "threshold": 0.1857
+      },
+      {
+        "component": "Motor mounting-plate screws",
+        "status": "PRESENT",
+        "distance": 0.0174,
+        "threshold": 0.1922
+      },
+      {
+        "component": "Pinion gear on motor",
+        "status": "PRESENT",
+        "distance": 0.0165,
+        "threshold": 0.213
+      },
+      {
+        "component": "Cable connector plugged into motor",
+        "status": "PRESENT",
+        "distance": 0.0314,
+        "threshold": 0.1465
+      }
+    ],
+    "annotated": "outputs/test_01_annotated.jpg"
+  },
+  {
+    "image": "test_02.webp",
+    "verdict": "OK",
+    "failed": [],
+    "checks": [
+      {
+        "component": "Base plate",
+        "status": "PRESENT",
+        "distance": 0.0019,
+        "threshold": 0.1401
+      },
+      {
+        "component": "Top-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0106,
+        "threshold": 0.2079
+      },
+      {
+        "component": "Top-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0278,
+        "threshold": 0.2299
+      },
+      {
+        "component": "Bottom-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.011,
+        "threshold": 0.1448
+      },
+      {
+        "component": "Bottom-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0186,
+        "threshold": 0.188
+      },
+      {
+        "component": "Large brass output gear",
+        "status": "PRESENT",
+        "distance": 0.0072,
+        "threshold": 0.1572
+      },
+      {
+        "component": "Output gear washer and nut",
+        "status": "PRESENT",
+        "distance": 0.0224,
+        "threshold": 0.1944
+      },
+      {
+        "component": "Middle (idler) gear",
+        "status": "PRESENT",
+        "distance": 0.0075,
+        "threshold": 0.1472
+      },
+      {
+        "component": "Circlip on idler gear",
+        "status": "PRESENT",
+        "distance": 0.0098,
+        "threshold": 0.1441
+      },
+      {
+        "component": "Compound gear (upper gear)",
+        "status": "PRESENT",
+        "distance": 0.0096,
+        "threshold": 0.1518
+      },
+      {
+        "component": "Circlip on compound gear",
+        "status": "PRESENT",
+        "distance": 0.011,
+        "threshold": 0.1646
+      },
+      {
+        "component": "Bearing blocks (pair)",
+        "status": "PRESENT",
+        "distance": 0.003,
+        "threshold": 0.1636
+      },
+      {
+        "component": "Bearing-block screws",
+        "status": "PRESENT",
+        "distance": 0.0032,
+        "threshold": 0.1489
+      },
+      {
+        "component": "Motor and mounting plate",
+        "status": "PRESENT",
+        "distance": 0.0052,
+        "threshold": 0.1857
+      },
+      {
+        "component": "Motor mounting-plate screws",
+        "status": "PRESENT",
+        "distance": 0.0129,
+        "threshold": 0.1922
+      },
+      {
+        "component": "Pinion gear on motor",
+        "status": "PRESENT",
+        "distance": 0.0132,
+        "threshold": 0.213
+      },
+      {
+        "component": "Cable connector plugged into motor",
+        "status": "PRESENT",
+        "distance": 0.0011,
+        "threshold": 0.1465
+      }
+    ],
+    "annotated": "outputs/test_02_annotated.jpg"
+  },
+  {
+    "image": "test_03.webp",
+    "verdict": "OK",
+    "failed": [],
+    "checks": [
+      {
+        "component": "Base plate",
+        "status": "PRESENT",
+        "distance": 0.0244,
+        "threshold": 0.1401
+      },
+      {
+        "component": "Top-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.1122,
+        "threshold": 0.2079
+      },
+      {
+        "component": "Top-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.1148,
+        "threshold": 0.2299
+      },
+      {
+        "component": "Bottom-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0281,
+        "threshold": 0.1448
+      },
+      {
+        "component": "Bottom-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.1181,
+        "threshold": 0.188
+      },
+      {
+        "component": "Large brass output gear",
+        "status": "PRESENT",
+        "distance": 0.019,
+        "threshold": 0.1572
+      },
+      {
+        "component": "Output gear washer and nut",
+        "status": "PRESENT",
+        "distance": 0.0696,
+        "threshold": 0.1944
+      },
+      {
+        "component": "Middle (idler) gear",
+        "status": "PRESENT",
+        "distance": 0.0049,
+        "threshold": 0.1472
+      },
+      {
+        "component": "Circlip on idler gear",
+        "status": "PRESENT",
+        "distance": 0.0137,
+        "threshold": 0.1441
+      },
+      {
+        "component": "Compound gear (upper gear)",
+        "status": "PRESENT",
+        "distance": 0.0325,
+        "threshold": 0.1518
+      },
+      {
+        "component": "Circlip on compound gear",
+        "status": "PRESENT",
+        "distance": 0.0281,
+        "threshold": 0.1646
+      },
+      {
+        "component": "Bearing blocks (pair)",
+        "status": "PRESENT",
+        "distance": 0.025,
+        "threshold": 0.1636
+      },
+      {
+        "component": "Bearing-block screws",
+        "status": "PRESENT",
+        "distance": 0.0214,
+        "threshold": 0.1489
+      },
+      {
+        "component": "Motor and mounting plate",
+        "status": "PRESENT",
+        "distance": 0.06,
+        "threshold": 0.1857
+      },
+      {
+        "component": "Motor mounting-plate screws",
+        "status": "PRESENT",
+        "distance": 0.0613,
+        "threshold": 0.1922
+      },
+      {
+        "component": "Pinion gear on motor",
+        "status": "PRESENT",
+        "distance": 0.078,
+        "threshold": 0.213
+      },
+      {
+        "component": "Cable connector plugged into motor",
+        "status": "PRESENT",
+        "distance": 0.0367,
+        "threshold": 0.1465
+      }
+    ],
+    "annotated": "outputs/test_03_annotated.jpg"
+  },
+  {
+    "image": "test_04.webp",
+    "verdict": "NOT OK",
+    "failed": [
+      "Circlip on idler gear"
+    ],
+    "checks": [
+      {
+        "component": "Base plate",
+        "status": "PRESENT",
+        "distance": 0.0074,
+        "threshold": 0.1401
+      },
+      {
+        "component": "Top-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0373,
+        "threshold": 0.2079
+      },
+      {
+        "component": "Top-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0026,
+        "threshold": 0.2299
+      },
+      {
+        "component": "Bottom-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0121,
+        "threshold": 0.1448
+      },
+      {
+        "component": "Bottom-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0193,
+        "threshold": 0.188
+      },
+      {
+        "component": "Large brass output gear",
+        "status": "PRESENT",
+        "distance": 0.0232,
+        "threshold": 0.1572
+      },
+      {
+        "component": "Output gear washer and nut",
+        "status": "PRESENT",
+        "distance": 0.0042,
+        "threshold": 0.1944
+      },
+      {
+        "component": "Middle (idler) gear",
+        "status": "PRESENT",
+        "distance": 0.0476,
+        "threshold": 0.1472
+      },
+      {
+        "component": "Circlip on idler gear",
+        "status": "MISSING_OR_MISPLACED",
+        "distance": 0.2081,
+        "threshold": 0.1441
+      },
+      {
+        "component": "Compound gear (upper gear)",
+        "status": "PRESENT",
+        "distance": 0.0091,
+        "threshold": 0.1518
+      },
+      {
+        "component": "Circlip on compound gear",
+        "status": "PRESENT",
+        "distance": 0.0113,
+        "threshold": 0.1646
+      },
+      {
+        "component": "Bearing blocks (pair)",
+        "status": "PRESENT",
+        "distance": 0.0135,
+        "threshold": 0.1636
+      },
+      {
+        "component": "Bearing-block screws",
+        "status": "PRESENT",
+        "distance": 0.0193,
+        "threshold": 0.1489
+      },
+      {
+        "component": "Motor and mounting plate",
+        "status": "PRESENT",
+        "distance": 0.0197,
+        "threshold": 0.1857
+      },
+      {
+        "component": "Motor mounting-plate screws",
+        "status": "PRESENT",
+        "distance": 0.02,
+        "threshold": 0.1922
+      },
+      {
+        "component": "Pinion gear on motor",
+        "status": "PRESENT",
+        "distance": 0.0167,
+        "threshold": 0.213
+      },
+      {
+        "component": "Cable connector plugged into motor",
+        "status": "PRESENT",
+        "distance": 0.0088,
+        "threshold": 0.1465
+      }
+    ],
+    "annotated": "outputs/test_04_annotated.jpg"
+  },
+  {
+    "image": "test_05.webp",
+    "verdict": "OK",
+    "failed": [],
+    "checks": [
+      {
+        "component": "Base plate",
+        "status": "PRESENT",
+        "distance": 0.0041,
+        "threshold": 0.1401
+      },
+      {
+        "component": "Top-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0188,
+        "threshold": 0.2079
+      },
+      {
+        "component": "Top-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0197,
+        "threshold": 0.2299
+      },
+      {
+        "component": "Bottom-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0436,
+        "threshold": 0.1448
+      },
+      {
+        "component": "Bottom-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0057,
+        "threshold": 0.188
+      },
+      {
+        "component": "Large brass output gear",
+        "status": "PRESENT",
+        "distance": 0.009,
+        "threshold": 0.1572
+      },
+      {
+        "component": "Output gear washer and nut",
+        "status": "PRESENT",
+        "distance": 0.0033,
+        "threshold": 0.1944
+      },
+      {
+        "component": "Middle (idler) gear",
+        "status": "PRESENT",
+        "distance": 0.007,
+        "threshold": 0.1472
+      },
+      {
+        "component": "Circlip on idler gear",
+        "status": "PRESENT",
+        "distance": 0.0036,
+        "threshold": 0.1441
+      },
+      {
+        "component": "Compound gear (upper gear)",
+        "status": "PRESENT",
+        "distance": 0.0114,
+        "threshold": 0.1518
+      },
+      {
+        "component": "Circlip on compound gear",
+        "status": "PRESENT",
+        "distance": 0.0069,
+        "threshold": 0.1646
+      },
+      {
+        "component": "Bearing blocks (pair)",
+        "status": "PRESENT",
+        "distance": 0.0038,
+        "threshold": 0.1636
+      },
+      {
+        "component": "Bearing-block screws",
+        "status": "PRESENT",
+        "distance": 0.0029,
+        "threshold": 0.1489
+      },
+      {
+        "component": "Motor and mounting plate",
+        "status": "PRESENT",
+        "distance": 0.0192,
+        "threshold": 0.1857
+      },
+      {
+        "component": "Motor mounting-plate screws",
+        "status": "PRESENT",
+        "distance": 0.0325,
+        "threshold": 0.1922
+      },
+      {
+        "component": "Pinion gear on motor",
+        "status": "PRESENT",
+        "distance": 0.0344,
+        "threshold": 0.213
+      },
+      {
+        "component": "Cable connector plugged into motor",
+        "status": "PRESENT",
+        "distance": 0.0362,
+        "threshold": 0.1465
+      }
+    ],
+    "annotated": "outputs/test_05_annotated.jpg"
+  },
+  {
+    "image": "test_06.webp",
+    "verdict": "NOT OK",
+    "failed": [
+      "Middle (idler) gear",
+      "Circlip on idler gear"
+    ],
+    "checks": [
+      {
+        "component": "Base plate",
+        "status": "PRESENT",
+        "distance": 0.0067,
+        "threshold": 0.1401
+      },
+      {
+        "component": "Top-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.1278,
+        "threshold": 0.2079
+      },
+      {
+        "component": "Top-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0954,
+        "threshold": 0.2299
+      },
+      {
+        "component": "Bottom-left mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.0283,
+        "threshold": 0.1448
+      },
+      {
+        "component": "Bottom-right mounting bolt + washer",
+        "status": "PRESENT",
+        "distance": 0.085,
+        "threshold": 0.188
+      },
+      {
+        "component": "Large brass output gear",
+        "status": "PRESENT",
+        "distance": 0.0323,
+        "threshold": 0.1572
+      },
+      {
+        "component": "Output gear washer and nut",
+        "status": "PRESENT",
+        "distance": 0.1017,
+        "threshold": 0.1944
+      },
+      {
+        "component": "Middle (idler) gear",
+        "status": "MISSING_OR_MISPLACED",
+        "distance": 0.4,
+        "threshold": 0.1472
+      },
+      {
+        "component": "Circlip on idler gear",
+        "status": "MISSING_OR_MISPLACED",
+        "distance": 0.3132,
+        "threshold": 0.1441
+      },
+      {
+        "component": "Compound gear (upper gear)",
+        "status": "PRESENT",
+        "distance": 0.0175,
+        "threshold": 0.1518
+      },
+      {
+        "component": "Circlip on compound gear",
+        "status": "PRESENT",
+        "distance": 0.0212,
+        "threshold": 0.1646
+      },
+      {
+        "component": "Bearing blocks (pair)",
+        "status": "PRESENT",
+        "distance": 0.0202,
+        "threshold": 0.1636
+      },
+      {
+        "component": "Bearing-block screws",
+        "status": "PRESENT",
+        "distance": 0.0236,
+        "threshold": 0.1489
+      },
+      {
+        "component": "Motor and mounting plate",
+        "status": "PRESENT",
+        "distance": 0.0369,
+        "threshold": 0.1857
+      },
+      {
+        "component": "Motor mounting-plate screws",
+        "status": "PRESENT",
+        "distance": 0.0352,
+        "threshold": 0.1922
+      },
+      {
+        "component": "Pinion gear on motor",
+        "status": "PRESENT",
+        "distance": 0.0497,
+        "threshold": 0.213
+      },
+      {
+        "component": "Cable connector plugged into motor",
+        "status": "PRESENT",
+        "distance": 0.0169,
+        "threshold": 0.1465
+      }
+    ],
+    "annotated": "outputs/test_06_annotated.jpg"
+  }
+]

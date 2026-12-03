@@ -1,0 +1,11 @@
+image,verdict,failed_components,annotated
+test_01.webp,OK,,outputs\test_01_annotated.jpg
+test_02.webp,OK,,outputs\test_02_annotated.jpg
+test_03.webp,OK,,outputs\test_03_annotated.jpg
+test_04.webp,NOT OK,Circlip on idler gear,outputs\test_04_annotated.jpg
+test_05.webp,OK,,outputs\test_05_annotated.jpg
+test_06.webp,NOT OK,Middle (idler) gear; Circlip on idler gear,outputs\test_06_annotated.jpg
+test_07.png,NOT OK,Base plate; Top-left mounting bolt + washer; Top-right mounting bolt + washer; Bottom-left mounting bolt + washer; Bottom-right mounting bolt + washer; Large brass output gear; Output gear washer and nut; Middle (idler) gear; Circlip on idler gear; Compound gear (upper gear); Circlip on compound gear; Bearing blocks (pair); Bearing-block screws; Motor and mounting plate; Motor mounting-plate screws; Pinion gear on motor; Cable connector plugged into motor,outputs\test_07_annotated.jpg
+test_08.png,NOT OK,Base plate; Bottom-left mounting bolt + washer; Bottom-right mounting bolt + washer; Large brass output gear; Output gear washer and nut; Middle (idler) gear; Circlip on idler gear,outputs\test_08_annotated.jpg
+test_09.png,NOT OK,Base plate; Top-right mounting bolt + washer; Bottom-left mounting bolt + washer; Bottom-right mounting bolt + washer; Large brass output gear; Output gear washer and nut; Middle (idler) gear; Circlip on idler gear; Compound gear (upper gear); Circlip on compound gear; Bearing blocks (pair); Bearing-block screws; Motor and mounting plate; Motor mounting-plate screws; Cable connector plugged into motor,outputs\test_09_annotated.jpg
+test_10.png,NOT OK,Base plate; Top-left mounting bolt + washer; Top-right mounting bolt + washer; Bottom-left mounting bolt + washer; Bottom-right mounting bolt + washer; Large brass output gear; Output gear washer and nut; Middle (idler) gear; Circlip on idler gear; Compound gear (upper gear); Circlip on compound gear; Bearing blocks (pair); Bearing-block screws; Motor and mounting plate; Motor mounting-plate screws; Pinion gear on motor; Cable connector plugged into motor,outputs\test_10_annotated.jpg
